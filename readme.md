@@ -108,22 +108,5 @@ selection resulted in stable coefficients and no benefit from regularization.
 Price is primarily driven by storage, RAM, CPU tier, touchscreen capability, 
 and premium brand effects.
 
-## Project Structure
-
-Laptop-Price-Prediction/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│   ├── 01_data_cleaning.ipynb
-│   └── 02_modeling.ipynb
-│
-├── results/
-│   ├── metrics.csv
-│   └── residual_plots/
-│
-└── README.md
 
 ## If you like this project, give it a star on GitHub.
